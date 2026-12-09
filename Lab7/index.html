@@ -1,0 +1,230 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Personal Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- SIDE NAVIGATION -->
+    <nav class="side-nav">
+        <h2>MY SPACE</h2>
+        <a href="#home">Home</a>
+        <a href="#login">Login</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#profile">Profile</a>
+        <a href="#progress">Progress</a>
+        <a href="#faq">More Info</a>
+    </nav>
+
+    <main class="main-content">
+
+        <!-- 1. TRANSPARENT IMAGE TEXT -->
+        <section id="home" class="hero">
+            <div class="hero-overlay">
+                <p class="eyebrow">WELCOME TO MY WEBSITE</p>
+                <h1>My Portfolio </h1>
+                <p>A little space to share my journey, interests and goals.</p>
+                <a class="primary-link" href="#profile">Discover More</a>
+            </div>
+        </section>
+
+        <!-- 2. FORM ON IMAGE -->
+        <section id="login" class="section">
+            <div class="section-heading">
+                <p class="eyebrow">GET CONNECTED</p>
+                <h2>Welcome Back</h2>
+            </div>
+
+            <div class="login-background">
+                <form class="login-form" id="loginForm">
+                    <h3>Member Login</h3>
+
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email"
+                           name="email"
+                           placeholder="Enter your email" required>
+
+                    <label for="password">Password</label>
+                    <input type="password" id="password"
+                           name="password"
+                           placeholder="Enter your password" required>
+
+                    <button type="submit" class="button">Login</button>
+                </form>
+            </div>
+        </section>
+
+        <!-- 3. AUTOMATIC SLIDESHOW -->
+        <section id="gallery" class="section">
+            <div class="section-heading">
+                <p class="eyebrow">PHOTO GALLERY</p>
+                <h2>Moments & Inspiration</h2>
+                <p>Enjoy a few images that change automatically.</p>
+            </div>
+
+            <div class="slideshow-container">
+
+                <div class="slide fade">
+                    <img src="image/madinah.jpeg"
+                         alt="Sunset in Madinah">
+                    <div class="slide-caption">Panorama</div>
+                </div>
+
+                <div class="slide fade">
+                    <img src="image/kayak.jpeg"
+                         alt="kayak volunteer ">
+                    <div class="slide-caption">Activity</div>
+                </div>
+
+                <div class="slide fade">
+                    <img src="image/makkah.jpeg"
+                         alt="Travel">
+                    <div class="slide-caption">Travel</div>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- 4. PROFILE CARD -->
+        <section id="profile" class="section">
+            <div class="section-heading">
+                <p class="eyebrow">GET TO KNOW ME</p>
+                <h2>My Profile</h2>
+                <p>A short introduction about me.</p>
+            </div>
+
+            <div class="profile-card">
+                <img class="profile-image"
+                     src="image/dina.jpeg"
+                     alt="Profile portrait">
+
+                <h3>Wan Nordina Aisyah</h3>
+                <p class="profile-title">Computer Science With Informatic Maritime Student</p>
+
+                <p class="profile-description">
+                    I enjoy learning new things, exploring creative ideas
+                    and developing my skills in technology.
+                </p>
+
+                <div class="social-links">
+                    <a href="https://www.instagram.com/"
+                       target="_blank" rel="noopener">Instagram</a>
+
+                    <a href="https://www.linkedin.com/"
+                       target="_blank" rel="noopener">LinkedIn</a>
+
+                    <a href="https://www.github.com/"
+                       target="_blank" rel="noopener">GitHub</a>
+                </div>
+
+                <a class="button contact-button"
+                   href="mailto:hello@example.com">Contact Me</a>
+            </div>
+        </section>
+
+        <!-- 5. PROGRESS BAR -->
+        <section id="progress" class="section">
+            <div class="section-heading">
+                <p class="eyebrow">SMALL STEPS EVERY DAY</p>
+                <h2>My Learning Progress</h2>
+            </div>
+
+            <div class="progress-card">
+
+                <div class="progress-label">
+                    <span>Project Completion</span>
+                    <strong id="progressText">0%</strong>
+                </div>
+
+                <div class="progress-container">
+                    <div class="progress-bar" id="progressBar"></div>
+                </div>
+
+                <div class="progress-buttons">
+                    <button class="button" id="increaseProgress">
+                        Increase Progress
+                    </button>
+
+                    <button class="button secondary-button" id="resetProgress">
+                        Reset
+                    </button>
+                </div>
+
+                <p class="small-note" id="progressMessage">
+                    Let's get started!
+                </p>
+
+            </div>
+        </section>
+
+        <!-- 6. COLLAPSIBLE SECTION -->
+        <section id="faq" class="section">
+            <div class="section-heading">
+                <p class="eyebrow">LEARN MORE</p>
+                <h2>Frequently Asked Questions</h2>
+                <p>Click the buttons to show or hide the answers.</p>
+            </div>
+
+            <div class="faq-list">
+
+                <div class="faq-item">
+                    <button class="collapsible" aria-expanded="false">
+                        What is this website about?
+                        <span>+</span>
+                    </button>
+
+                    <div class="collapsible-content">
+                        <p>
+                            This is a personal portfolio homepage created
+                            using HTML, CSS and JavaScript.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="collapsible" aria-expanded="false">
+                        What technologies are used?
+                        <span>+</span>
+                    </button>
+
+                    <div class="collapsible-content">
+                        <p>
+                            HTML is used for the structure, CSS for the
+                            design, and JavaScript for interactive features.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="collapsible" aria-expanded="false">
+                        Can I customise this website?
+                        <span>+</span>
+                    </button>
+
+                    <div class="collapsible-content">
+                        <p>
+                            Yes. You can change the text, images, colours,
+                            profile information and links.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- FOOTER -->
+        <footer>
+            <p>© 2026 My Personal Portfolio | Created for Lab Exercise 7</p>
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
