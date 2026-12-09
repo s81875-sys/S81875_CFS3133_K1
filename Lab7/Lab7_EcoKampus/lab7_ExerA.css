@@ -1,0 +1,248 @@
+/* General Page Styling */
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f4f7f4;
+    color: #333;
+}
+
+/* Side Navigation */
+.sidebar {
+    width: 220px;
+    height: 100%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    background-color: #174d35;
+    padding-top: 20px;
+    z-index: 1000;
+}
+
+.sidebar h2 {
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+
+.sidebar a {
+    display: block;
+    color: white;
+    padding: 15px 20px;
+    text-decoration: none;
+    transition: background-color 0.3s;
+}
+
+.sidebar a:hover {
+    background-color: #4caf50;
+}
+
+/* Main Content */
+main {
+    margin-left: 220px;
+}
+
+/* Banner Section */
+.banner {
+    position: relative;
+    width: 100%;
+}
+
+.banner img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    display: block;
+}
+
+.banner-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: white;
+    padding: 20px;
+    width: 80%;
+    background-color: rgba(0, 0, 0, 0.6);
+    border-radius: 10px;
+}
+
+/* General Sections */
+.section {
+    padding: 40px;
+    text-align: center;
+    min-height: 200px;
+}
+
+.section h2 {
+    color: #174d35;
+    margin-bottom: 20px;
+}
+
+#about {
+    background-color: white;
+    line-height: 1.8;
+}
+
+/* Slideshow */
+.slideshow-container {
+    max-width: 800px;
+    margin: auto;
+    position: relative;
+}
+
+.slide {
+    display: none;
+}
+
+.slide img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.caption {
+    background-color: rgba(0, 0, 0, 0.7);
+    color: white;
+    padding: 12px;
+    font-size: 18px;
+}
+
+/* Progress Bar */
+.progress-container {
+    background-color: #ddd;
+    height: 25px;
+    width: 80%;
+    max-width: 600px;
+    margin: 20px auto;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.progress-bar {
+    background-color: #4caf50;
+    height: 100%;
+    width: 0%;
+    transition: width 0.4s;
+}
+
+#percentage {
+    font-size: 20px;
+    font-weight: bold;
+    color: #174d35;
+}
+
+#message {
+    color: #16813d;
+    font-weight: bold;
+}
+
+button {
+    background-color: #174d35;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    margin: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+button:hover {
+    background-color: #4caf50;
+}
+
+button:disabled {
+    background-color: #999;
+    cursor: not-allowed;
+}
+
+/* FAQ Section */
+#faq {
+    background-color: white;
+}
+
+.collapsible {
+    background-color: #174d35;
+    color: white;
+    width: 100%;
+    max-width: 700px;
+    text-align: left;
+    margin: 5px auto;
+    display: block;
+}
+
+.content {
+    display: none;
+    padding: 15px;
+    background-color: #e8f5e9;
+    max-width: 700px;
+    margin: auto;
+    text-align: left;
+}
+
+/* Footer */
+footer {
+    background-color: #174d35;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Responsive Design */
+@media screen and (max-width: 768px) {
+
+    .sidebar {
+        width: 100%;
+        height: auto;
+        position: relative;
+        padding: 5px;
+    }
+
+    .sidebar h2 {
+        margin: 5px;
+    }
+
+    .sidebar a {
+        display: inline-block;
+        padding: 10px;
+    }
+
+    main {
+        margin-left: 0;
+    }
+
+    .banner img {
+        height: 250px;
+    }
+
+    .banner-text {
+        width: 90%;
+        padding: 10px;
+    }
+
+    .banner-text h1 {
+        font-size: 22px;
+    }
+
+    .section {
+        padding: 25px 15px;
+    }
+
+    .slide img {
+        height: 220px;
+    }
+
+    .progress-container {
+        width: 95%;
+    }
+}

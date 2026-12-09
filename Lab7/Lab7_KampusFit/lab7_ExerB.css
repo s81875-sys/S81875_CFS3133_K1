@@ -1,0 +1,395 @@
+/* GENERAL STYLING*/
+* {
+    box-sizing: border-box;
+}
+html {
+    scroll-behavior: smooth;
+}
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f5f5f0;
+    color: #222;
+}
+:root {
+    --dark: #171a19;
+    --lime: #b7f34a;
+    --white: #ffffff;
+    --grey: #777f79;
+}
+
+/* SIDE NAVIGATION */
+.sidebar {
+    width: 230px;
+    height: 100%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    background-color: var(--dark);
+    padding-top: 30px;
+    z-index: 1000;
+}
+.sidebar h2 {
+    color: var(--lime);
+    text-align: center;
+    font-size: 27px;
+    letter-spacing: 2px;
+    margin-bottom: 40px;
+}
+.sidebar a {
+    display: block;
+    color: white;
+    padding: 17px 25px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+    border-left: 4px solid transparent;
+}
+.sidebar a:hover {
+    background-color: #303632;
+    color: var(--lime);
+    border-left: 4px solid var(--lime);
+}
+/* Main Content */
+main {
+    margin-left: 230px;
+}
+
+/* BANNER SECTION*/
+
+.banner {
+    height: 450px;
+    background-image:
+        linear-gradient(rgba(0,0,0,0.35), rgba(0,0,0,0.5)),
+        url("banner.jpeg");
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.banner-overlay {
+    background-color: rgba(23, 26, 25, 0.78);
+    color: white;
+    text-align: center;
+    padding: 35px;
+    width: 80%;
+    border-radius: 15px;
+    border: 1px solid rgba(183,243,74,0.5);
+}
+
+.banner-overlay h1 {
+    font-size: 42px;
+    margin-bottom: 15px;
+    color: var(--lime);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.banner-overlay p {
+    font-size: 19px;
+    letter-spacing: 1px;
+}
+
+/* GENERAL SECTIONS */
+.section {
+    padding: 65px 40px;
+    text-align: center;
+}
+
+.section h2 {
+    color: var(--dark);
+    font-size: 30px;
+    margin-bottom: 30px;
+}
+
+.section h2::after {
+    content: "";
+    display: block;
+    width: 60px;
+    height: 4px;
+    background-color: var(--lime);
+    margin: 12px auto;
+}
+
+/* ABOUT SECTION */
+
+.about {
+    background-color: var(--white);
+}
+
+.about p {
+    max-width: 800px;
+    margin: auto;
+    font-size: 17px;
+    line-height: 1.9;
+    color: #555;
+}
+
+/* COACH SECTION */
+
+.coach {
+    background-color: #e9eee7;
+}
+
+.profile-card {
+    background-color: white;
+    max-width: 420px;
+    margin: auto;
+    padding: 35px;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+    border-bottom: 5px solid var(--lime);
+    transition: 0.3s;
+}
+
+.profile-card:hover {
+    transform: translateY(-5px);
+}
+
+.profile-card img {
+    width: 155px;
+    height: 155px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid var(--lime);
+}
+
+.profile-card h3 {
+    color: var(--dark);
+    font-size: 24px;
+    margin-bottom: 5px;
+}
+
+.profile-card h4 {
+    color: #6b8c35;
+    margin-top: 5px;
+}
+
+.profile-card p {
+    line-height: 1.8;
+    color: #666;
+}
+
+/* Social Media */
+
+.social-links {
+    margin: 25px 0;
+}
+
+.social-links a {
+    display: inline-block;
+    color: var(--dark);
+    background-color: #edf5df;
+    padding: 9px 12px;
+    margin: 5px;
+    border-radius: 20px;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.social-links a:hover {
+    background-color: var(--lime);
+}
+
+/* Contact Button */
+
+.contact-button {
+    display: inline-block;
+    background-color: var(--dark);
+    color: white;
+    padding: 13px 30px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.contact-button:hover {
+    background-color: var(--lime);
+    color: var(--dark);
+}
+
+/* JOIN SECTION */
+.join-section {
+    background-color: var(--white);
+}
+
+/* Form Background */
+
+.form-background {
+    background-image:
+        linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),
+        url("formbg.jpeg");
+    background-size: cover;
+    background-position: center;
+    padding: 50px 20px;
+    border-radius: 15px;
+}
+
+/* Registration Form */
+
+.registration-form {
+    background-color: rgba(255,255,255,0.96);
+    max-width: 500px;
+    margin: auto;
+    padding: 35px;
+    border-radius: 15px;
+    text-align: left;
+}
+
+.registration-form h3 {
+    text-align: center;
+    color: var(--dark);
+    font-size: 23px;
+    margin-bottom: 25px;
+}
+
+/* Form Labels */
+
+.registration-form label {
+    display: block;
+    margin-top: 18px;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #333;
+}
+
+/* Form Inputs */
+
+.registration-form input,
+.registration-form select {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #ccc;
+    border-radius: 7px;
+    font-size: 15px;
+    background-color: white;
+}
+
+.registration-form input:focus,
+.registration-form select:focus {
+    outline: none;
+    border: 2px solid #91c83e;
+}
+
+/* PROGRESS BAR*/
+.progress-container {
+    width: 100%;
+    height: 22px;
+    background-color: #ddd;
+    border-radius: 20px;
+    overflow: hidden;
+    margin-top: 20px;
+}
+.progress-bar {
+    width: 0%;
+    height: 100%;
+    background-color: var(--lime);
+    transition: width 0.3s;
+}
+#progressText {
+    text-align: center;
+    font-weight: bold;
+    color: var(--dark);
+}
+#progressMessage {
+    text-align: center;
+    color: #638c22;
+    font-weight: bold;
+}
+
+/* SUBMIT BUTTON */
+#submitButton {
+    width: 100%;
+    margin-top: 25px;
+    padding: 15px;
+    background-color: var(--dark);
+    color: white;
+    border: none;
+    border-radius: 7px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#submitButton:hover {
+    background-color: var(--lime);
+    color: var(--dark);
+}
+
+#formMessage {
+    text-align: center;
+    font-weight: bold;
+    color: #638c22;
+}
+
+/* FOOTER*/
+footer {
+    background-color: var(--dark);
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+footer p {
+    margin: 0;
+}
+
+/* RESPONSIVE DESIGN*/
+@media screen and (max-width: 768px) {
+
+    .sidebar {
+        width: 100%;
+        height: auto;
+        position: relative;
+        padding: 5px;
+        text-align: center;
+    }
+
+    .sidebar h2 {
+        margin: 10px;
+    }
+
+    .sidebar a {
+        display: inline-block;
+        padding: 12px;
+        font-size: 14px;
+    }
+
+    main {
+        margin-left: 0;
+    }
+    .banner {
+        height: 300px;
+    }
+    .banner-overlay {
+        width: 90%;
+        padding: 20px;
+    }
+    .banner-overlay h1 {
+        font-size: 25px;
+    }
+    .banner-overlay p {
+        font-size: 15px;
+    }
+    .section {
+        padding: 40px 15px;
+    }
+    .profile-card {
+        width: 100%;
+        padding: 25px;
+    }
+    .form-background {
+        padding: 15px;
+    }
+    .registration-form {
+        width: 100%;
+        padding: 20px;
+    }
+}
+

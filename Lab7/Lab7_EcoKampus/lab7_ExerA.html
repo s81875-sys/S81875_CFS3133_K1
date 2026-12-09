@@ -1,0 +1,153 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoKampus Volunteer Day</title>
+
+    <!-- Link External CSS -->
+    <link rel="stylesheet" href="lab7_ExerA.css">
+
+    <!-- Link External JavaScript -->
+    <script src="lab7_ExerA.js" defer></script>
+</head>
+
+<body>
+
+    <!-- Error Identification -->
+    <!-- Error 1 (Line 8): .banner position was static instead of relative. -->
+    <!-- Error 2 (Line 12): Background colour was not transparent. It should use rgba(). -->
+    <!-- Error 3 (Line 39): getElementsByClassName used "slides" instead of "slide". -->
+    <!-- Error 4 (Line 45): Incorrect array index. It should use slideIndex - 1. -->
+    <!-- Error 5 (Line 46): setTimeout called showSlides() immediately instead of passing the function. -->
+    <!-- Error 6 (Line 51): Incorrect ID capitalization. "Join" should be "join". -->
+    <!-- Error 7 (Line 54): Progress bar width was missing the percentage (%) unit. -->
+    <!-- Error 8 (Line 58): querySelector was missing the dot before the collapsible class. -->
+    <!-- Error 9 (Line 61): Assignment operator (=) was used instead of a proper condition. -->
+
+    <!-- Side Navigation -->
+    <nav class="sidebar">
+        <h2>EcoKampus</h2>
+
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#progress">Registration</a>
+        <a href="#faq">FAQ</a>
+    </nav>
+
+    <!-- Main Page Content -->
+    <main>
+
+        <!-- Banner Section -->
+        <section id="home" class="banner">
+            <img src="banner.jpeg" alt="Students cleaning the beach">
+
+            <div class="banner-text">
+                <h1>EcoKampus Volunteer Day</h1>
+                <p>Make a Difference, Protect Our Environment!</p>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section">
+            <h2>About Our Event</h2>
+
+            <p>
+                Join EcoKampus for a meaningful volunteer experience!
+                Together, we can protect our environment through beach
+                cleaning, tree planting and recycling activities.
+            </p>
+        </section>
+
+        <!-- Slideshow Section -->
+        <section id="gallery" class="section">
+            <h2>Our Activities</h2>
+
+            <div class="slideshow-container">
+
+                <div class="slide">
+                    <img src="photo1.jpeg" alt="Beach clean-up">
+                    <div class="caption">Beach Clean-up</div>
+                </div>
+
+                <div class="slide">
+                    <img src="photo2.jpeg" alt="Tree planting">
+                    <div class="caption">Tree Planting</div>
+                </div>
+
+                <div class="slide">
+                    <img src="photo3.jpeg" alt="Recycling booth">
+                    <div class="caption">Recycling Booth</div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Volunteer Progress Section -->
+        <section id="progress" class="section">
+            <h2>Volunteer Registration Progress</h2>
+
+            <p>Help us reach our registration target!</p>
+
+            <div class="progress-container">
+                <div class="progress-bar" id="bar"></div>
+            </div>
+
+            <p id="percentage">0%</p>
+
+            <p id="message"></p>
+
+            <button id="join" type="button">
+                Join as Volunteer
+            </button>
+
+            <button id="reset" type="button">
+                Reset
+            </button>
+        </section>
+
+        <!-- FAQ Section -->
+        <section id="faq" class="section">
+            <h2>Frequently Asked Questions</h2>
+
+            <button class="collapsible" type="button">
+                Who can join?
+            </button>
+
+            <div class="content">
+                <p>All UMT students are welcome to join this event.</p>
+            </div>
+
+            <button class="collapsible" type="button">
+                What should I bring?
+            </button>
+
+            <div class="content">
+                <p>
+                    Volunteers should bring water bottles, comfortable
+                    clothing, gloves and suitable footwear.
+                </p>
+            </div>
+
+            <button class="collapsible" type="button">
+                Is registration free?
+            </button>
+
+            <div class="content">
+                <p>Yes! Participation in this volunteer event is free.</p>
+            </div>
+
+        </section>
+
+        <!-- Footer -->
+        <footer>
+            <p>&copy; 2026 EcoKampus Volunteer Day. All Rights Reserved.</p>
+        </footer>
+
+    </main>
+
+</body>
+</html>
+
