@@ -1,0 +1,244 @@
+
+/* GENERAL SETTINGS */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    color: #172b45;
+    scroll-behavior: smooth;
+}
+
+section {
+    scroll-margin-top: 70px;
+}
+
+h2 {
+    font-weight: bold;
+    color: #073763;
+}
+
+
+/* NAVIGATION BAR */
+.navbar {
+    background-color: #061d38;
+    padding: 12px 0;
+}
+
+.navbar-brand {
+    font-size: 22px;
+    color: white;
+}
+
+.nav-link {
+    color: white !important;
+    margin-left: 15px;
+}
+
+.nav-link:hover {
+    color: #20c9c3 !important;
+}
+
+/* SMALL LOGO AT LEFT*/
+.company-logo {
+    width: 35px;
+    height: 35px;
+    object-fit: contain;
+}
+
+
+/* HERO SECTION */
+.hero-section {
+    background:
+        linear-gradient(
+            rgba(0, 20, 45, 0.65),
+            rgba(0, 20, 45, 0.65)
+        ),
+        url("../images/hero-tech.jpg");
+
+    background-size: cover;
+    background-position: center;
+
+    min-height: 520px;
+
+    display: flex;
+    align-items: center;
+
+    padding-top: 70px;
+    color: white;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.hero-content h1 {
+    font-size: 45px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.hero-content h4 {
+    color: #20c9c3;
+    margin-bottom: 15px;
+}
+
+.hero-content p {
+    font-size: 17px;
+    line-height: 1.7;
+}
+
+.hero-content .btn {
+    background-color: #08b7b2;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 25px;
+}
+
+.hero-content .btn:hover {
+    background-color: #078d91;
+}
+
+
+/* WHY CHOOSE US */
+.why-section {
+    background-color: #f3f8fc;
+}
+
+.feature-box {
+    background-color: white;
+    padding: 25px;
+    border-radius: 12px;
+    height: 100%;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+}
+
+.feature-box h4 {
+    color: #078d91;
+    font-weight: bold;
+}
+
+
+/* ABOUT SECTION */
+.about-section {
+    background-color: white;
+}
+
+.about-section h2 {
+    margin-bottom: 20px;
+}
+
+.about-section h5 {
+    color: #078d91;
+    font-weight: bold;
+}
+
+.about-section img {
+    width: 100%;
+    max-height: 350px;
+    object-fit: cover;
+}
+
+
+/* SERVICES SECTION */
+.services-section {
+    background-color: #eaf4fb;
+}
+
+.service-card {
+    border: none;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+    transition: transform 0.3s;
+}
+
+.service-card:hover {
+    transform: translateY(-7px);
+}
+
+.service-img {
+    height: 180px;
+    width: 100%;
+    object-fit: cover;
+}
+
+.service-card h5 {
+    color: #087c9c;
+    font-weight: bold;
+}
+
+.service-card p {
+    font-size: 14px;
+}
+
+
+/* CONTACT SECTION */
+.contact-section {
+    background-color: white;
+}
+
+.contact-section h4 {
+    color: #078d91;
+    font-weight: bold;
+}
+
+.contact-section .form-control {
+    border-radius: 7px;
+    padding: 10px;
+}
+
+.contact-section .btn {
+    background-color: #08aaa9;
+    color: white;
+    border: none;
+    padding: 10px 25px;
+}
+
+.contact-section .btn:hover {
+    background-color: #087f86;
+}
+
+#formMessage {
+    font-weight: bold;
+}
+
+
+/* FOOTER */
+.footer-section {
+    background-color: #061d38;
+    color: white;
+}
+
+.footer-section h5 {
+    font-weight: bold;
+    color: #20c9c3;
+}
+
+.footer-section p {
+    margin-bottom: 8px;
+    font-size: 14px;
+}
+
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 768px) {
+
+    .hero-section {
+        min-height: 430px;
+        padding: 100px 20px 40px;
+    }
+
+    .hero-content h1 {
+        font-size: 32px;
+    }
+
+    .hero-content h4 {
+        font-size: 19px;
+    }
+
+    .company-logo {
+        margin-top: 10px;
+    }
+
+}
+
