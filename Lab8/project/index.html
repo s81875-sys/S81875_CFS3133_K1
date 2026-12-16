@@ -1,0 +1,649 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Pantai Permai Resort</title>
+
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/theme.css">
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- 1. Responsive Navigation Bar -->
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+        <div class="container">
+
+            <a class="navbar-brand d-flex align-items-center" href="#home">
+                <span class="brand-logo">P</span>
+                <span>Pantai Permai Resort</span>
+            </a>
+
+            <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#navbarMenu"
+                aria-controls="navbarMenu"
+                aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarMenu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#home">Home</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">About</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#rooms">Rooms</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contact</a>
+                    </li>
+                </ul>
+            </div>
+
+        </div>
+    </nav>
+
+
+    <!-- 2. Hero Carousel -->
+    <section id="home">
+
+        <div id="resortCarousel" class="carousel slide"
+            data-bs-ride="carousel">
+
+            <!-- Carousel Indicators -->
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#resortCarousel"
+                    data-bs-slide-to="0" class="active"
+                    aria-current="true" aria-label="Slide 1"></button>
+
+                <button type="button" data-bs-target="#resortCarousel"
+                    data-bs-slide-to="1" aria-label="Slide 2"></button>
+
+                <button type="button" data-bs-target="#resortCarousel"
+                    data-bs-slide-to="2" aria-label="Slide 3"></button>
+            </div>
+
+            <!-- Carousel Slides -->
+            <div class="carousel-inner">
+
+                <div class="carousel-item active hero-slide slide-one">
+                    <div class="container">
+                        <div class="hero-content">
+                            <h1 class="display-3">Welcome to Pantai Permai</h1>
+                            <p>Enjoy a peaceful stay by the beautiful beach.</p>
+                            <a href="#rooms" class="btn btn-brand">Explore Our Rooms</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="carousel-item hero-slide slide-two">
+                    <div class="container">
+                        <div class="hero-content">
+                            <h1 class="display-3">Relax and Unwind</h1>
+                            <p>Experience comfort surrounded by tropical beauty.</p>
+                            <a href="#about" class="btn btn-brand">Discover More</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="carousel-item hero-slide slide-three">
+                    <div class="container">
+                        <div class="hero-content">
+                            <h1 class="display-3">Your Perfect Getaway</h1>
+                            <p>Create wonderful memories with your loved ones.</p>
+                            <a href="#contact" class="btn btn-brand">Book Your Stay</a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Previous Control -->
+            <button class="carousel-control-prev" type="button"
+                data-bs-target="#resortCarousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon"
+                    aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+
+            <!-- Next Control -->
+            <button class="carousel-control-next" type="button"
+                data-bs-target="#resortCarousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon"
+                    aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+
+        </div>
+    </section>
+
+
+    <!-- 3. About Section - Bootstrap Grid Layout -->
+    <section id="about" class="section-padding">
+        <div class="container">
+
+            <div class="row align-items-center g-4">
+
+                <!-- About Image -->
+                <div class="col-md-6">
+                    <img src="image/resort.jpg"
+                        class="img-fluid rounded about-image"
+                        alt="Beautiful tropical resort with swimming pool">
+                </div>
+
+                <!-- About Text -->
+                <div class="col-md-6">
+                    <span class="section-label">ABOUT US</span>
+                    <h2>Welcome to Pantai Permai Resort</h2>
+
+                    <p>
+                        Pantai Permai Resort offers a relaxing place to stay
+                        in Kuala Terengganu. Surrounded by beautiful coastal
+                        scenery, our resort is a suitable destination for
+                        families, couples and friends.
+                    </p>
+
+                    <p>
+                        Enjoy comfortable accommodation, friendly service
+                        and a peaceful environment during your stay with us.
+                    </p>
+
+                    <a href="#rooms" class="btn btn-brand">
+                        View Our Rooms
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- 4. Room Cards -->
+    <section id="rooms" class="section-padding rooms-section">
+        <div class="container">
+
+            <div class="text-center section-heading">
+                <span class="section-label">ACCOMMODATION</span>
+                <h2>Our Rooms</h2>
+                <p>Choose the perfect room for your stay.</p>
+            </div>
+
+            <div class="row row-cols-1 row-cols-md-3 g-4">
+
+                <!-- Standard Room -->
+                <div class="col">
+                    <div class="card h-100 room-card">
+
+                        <img src="image/standard-room.jpg"
+                            class="card-img-top room-image"
+                            alt="Standard Room with comfortable beds">
+
+                        <div class="card-body">
+                            <span class="badge text-bg-success">Comfortable</span>
+
+                            <h5 class="card-title mt-3">Standard Room</h5>
+
+                            <p class="card-text">
+                                A simple and comfortable room suitable
+                                for couples or small families.
+                            </p>
+
+                            <h5 class="room-price">RM 150 / night</h5>
+
+                            <button class="btn btn-brand w-100"
+                                data-bs-toggle="modal"
+                                data-bs-target="#bookingModal">
+                                Book Now
+                            </button>
+                        </div>
+
+                    </div>
+                </div>
+
+
+                <!-- Deluxe Room -->
+                <div class="col">
+                    <div class="card h-100 room-card">
+
+                        <img src="image/deluxe-room.jpg"
+                            class="card-img-top room-image"
+                            alt="Deluxe Room with sea view">
+
+                        <div class="card-body">
+                            <span class="badge text-bg-primary">Popular</span>
+
+                            <h5 class="card-title mt-3">Deluxe Room</h5>
+
+                            <p class="card-text">
+                                Enjoy a spacious room with a beautiful
+                                view and additional comfort.
+                            </p>
+
+                            <h5 class="room-price">RM 250 / night</h5>
+
+                            <button class="btn btn-brand w-100"
+                                data-bs-toggle="modal"
+                                data-bs-target="#bookingModal">
+                                Book Now
+                            </button>
+                        </div>
+
+                    </div>
+                </div>
+
+
+                <!-- Family Room -->
+                <div class="col">
+                    <div class="card h-100 room-card">
+
+                        <img src="image/family-room.jpg"
+                            class="card-img-top room-image"
+                            alt="Family Room with two beds">
+
+                        <div class="card-body">
+                            <span class="badge text-bg-warning">Family Choice</span>
+
+                            <h5 class="card-title mt-3">Family Room</h5>
+
+                            <p class="card-text">
+                                A spacious room designed for families
+                                travelling together.
+                            </p>
+
+                            <h5 class="room-price">RM 350 / night</h5>
+
+                            <button class="btn btn-brand w-100"
+                                data-bs-toggle="modal"
+                                data-bs-target="#bookingModal">
+                                Book Now
+                            </button>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- 5. FAQ Accordion -->
+    <section class="section-padding">
+        <div class="container">
+
+            <div class="text-center section-heading">
+                <span class="section-label">NEED HELP?</span>
+                <h2>Frequently Asked Questions</h2>
+            </div>
+
+            <div class="accordion" id="faqAccordion">
+
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button" type="button"
+                            data-bs-toggle="collapse"
+                            data-bs-target="#faqOne"
+                            aria-expanded="true"
+                            aria-controls="faqOne">
+                            What time is check-in and check-out?
+                        </button>
+                    </h2>
+
+                    <div id="faqOne" class="accordion-collapse collapse show"
+                        data-bs-parent="#faqAccordion">
+                        <div class="accordion-body">
+                            Check-in starts at 3:00 PM and check-out is
+                            before 12:00 PM.
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button"
+                            data-bs-toggle="collapse"
+                            data-bs-target="#faqTwo"
+                            aria-expanded="false"
+                            aria-controls="faqTwo">
+                            Can I make a room reservation online?
+                        </button>
+                    </h2>
+
+                    <div id="faqTwo" class="accordion-collapse collapse"
+                        data-bs-parent="#faqAccordion">
+                        <div class="accordion-body">
+                            Yes. You can submit the booking enquiry form
+                            on our website.
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button"
+                            data-bs-toggle="collapse"
+                            data-bs-target="#faqThree"
+                            aria-expanded="false"
+                            aria-controls="faqThree">
+                            Are family rooms available?
+                        </button>
+                    </h2>
+
+                    <div id="faqThree" class="accordion-collapse collapse"
+                        data-bs-parent="#faqAccordion">
+                        <div class="accordion-body">
+                            Yes. We provide family room accommodation
+                            for guests travelling with their families.
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- 6. Booking Enquiry Form -->
+    <section id="contact" class="section-padding booking-section">
+        <div class="container">
+
+            <div class="text-center section-heading">
+                <span class="section-label">MAKE A RESERVATION</span>
+                <h2>Booking Enquiry</h2>
+                <p>Fill in the form below to enquire about your stay.</p>
+            </div>
+
+            <div class="booking-form mx-auto">
+
+                <form id="bookingForm" class="row g-3 needs-validation"
+                    novalidate>
+
+                    <!-- Guest Name -->
+                    <div class="col-md-6">
+                        <label for="guestName" class="form-label">
+                            Full Name
+                        </label>
+
+                        <input type="text" class="form-control"
+                            id="guestName" required>
+
+                        <div class="invalid-feedback">
+                            Please enter your full name.
+                        </div>
+                    </div>
+
+
+                    <!-- Email -->
+                    <div class="col-md-6">
+                        <label for="guestEmail" class="form-label">
+                            Email Address
+                        </label>
+
+                        <input type="email" class="form-control"
+                            id="guestEmail" required>
+
+                        <div class="invalid-feedback">
+                            Please enter a valid email address.
+                        </div>
+                    </div>
+
+
+                    <!-- Phone Number -->
+                    <div class="col-md-6">
+                        <label for="guestPhone" class="form-label">
+                            Phone Number
+                        </label>
+
+                        <div class="input-group">
+                            <span class="input-group-text">+60</span>
+
+                            <input type="tel" class="form-control"
+                                id="guestPhone" required>
+                        </div>
+
+                        <div class="invalid-feedback">
+                            Please enter your phone number.
+                        </div>
+                    </div>
+
+
+                    <!-- Room Selection -->
+                    <div class="col-md-6">
+                        <label for="roomType" class="form-label">
+                            Room Type
+                        </label>
+
+                        <select class="form-select" id="roomType" required>
+                            <option value="" selected disabled>
+                                Select a room
+                            </option>
+
+                            <option>Standard Room</option>
+                            <option>Deluxe Room</option>
+                            <option>Family Room</option>
+                        </select>
+
+                        <div class="invalid-feedback">
+                            Please select a room type.
+                        </div>
+                    </div>
+
+
+                    <!-- Check-in Date -->
+                    <div class="col-md-6">
+                        <label for="checkIn" class="form-label">
+                            Check-in Date
+                        </label>
+
+                        <input type="date" class="form-control"
+                            id="checkIn" required>
+
+                        <div class="invalid-feedback">
+                            Please select your check-in date.
+                        </div>
+                    </div>
+
+
+                    <!-- Check-out Date -->
+                    <div class="col-md-6">
+                        <label for="checkOut" class="form-label">
+                            Check-out Date
+                        </label>
+
+                        <input type="date" class="form-control"
+                            id="checkOut" required>
+
+                        <div class="invalid-feedback">
+                            Please select your check-out date.
+                        </div>
+                    </div>
+
+
+                    <!-- Number of Guests -->
+                    <div class="col-md-6">
+                        <label for="guests" class="form-label">
+                            Number of Guests
+                        </label>
+
+                        <select class="form-select" id="guests" required>
+                            <option value="" selected disabled>
+                                Select number of guests
+                            </option>
+
+                            <option>1 Guest</option>
+                            <option>2 Guests</option>
+                            <option>3 Guests</option>
+                            <option>4 Guests</option>
+                            <option>5 Guests</option>
+                        </select>
+
+                        <div class="invalid-feedback">
+                            Please select the number of guests.
+                        </div>
+                    </div>
+
+
+                    <!-- Special Request -->
+                    <div class="col-md-6">
+                        <label for="requests" class="form-label">
+                            Special Requests
+                        </label>
+
+                        <input type="text" class="form-control"
+                            id="requests"
+                            placeholder="Optional requests">
+                    </div>
+
+
+                    <!-- Terms and Conditions -->
+                    <div class="col-12">
+                        <div class="form-check">
+                            <input class="form-check-input"
+                                type="checkbox" id="agreeTerms" required>
+
+                            <label class="form-check-label"
+                                for="agreeTerms">
+                                I agree to the booking terms and conditions.
+                            </label>
+
+                            <div class="invalid-feedback">
+                                You must agree before submitting.
+                            </div>
+                        </div>
+                    </div>
+
+
+                    <!-- Submit Button -->
+                    <div class="col-12">
+                        <button class="btn btn-brand w-100"
+                            type="submit">
+                            Submit Enquiry
+                        </button>
+                    </div>
+
+
+                    <!-- Success Alert -->
+                    <div class="col-12">
+                        <div class="alert alert-success d-none"
+                            id="successAlert" role="alert">
+                            Your booking enquiry has been submitted successfully!
+                        </div>
+                    </div>
+
+                </form>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- 7. Modal -->
+    <div class="modal fade" id="bookingModal" tabindex="-1"
+        aria-labelledby="bookingModalLabel" aria-hidden="true">
+
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+
+                <div class="modal-header">
+                    <h5 class="modal-title" id="bookingModalLabel">
+                        Special Resort Offer
+                    </h5>
+
+                    <button type="button" class="btn-close"
+                        data-bs-dismiss="modal"
+                        aria-label="Close"></button>
+                </div>
+
+                <div class="modal-body">
+                    Enjoy a relaxing stay at Pantai Permai Resort.
+                    Submit a booking enquiry to learn more about
+                    our available rooms.
+                </div>
+
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary"
+                        data-bs-dismiss="modal">
+                        Close
+                    </button>
+
+                    <a href="#contact" class="btn btn-brand"
+                        data-bs-dismiss="modal">
+                        Enquire Now
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+
+    <!-- 8. Footer -->
+    <footer class="site-footer">
+        <div class="container">
+
+            <div class="row g-4">
+
+                <div class="col-md-6">
+                    <h5>Pantai Permai Resort</h5>
+                    <p>
+                        Enjoy a peaceful and comfortable stay
+                        by the beautiful coast of Kuala Terengganu.
+                    </p>
+
+                    <p>
+                        Address: Kuala Terengganu, Terengganu, Malaysia
+                    </p>
+                </div>
+
+                <div class="col-md-6">
+                    <h5>Quick Links</h5>
+
+                    <ul class="footer-links">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#rooms">Rooms</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <hr>
+
+            <p class="copyright mb-0">
+                &copy; <span id="footerYear"></span>
+                Pantai Permai Resort. All Rights Reserved.
+            </p>
+
+        </div>
+    </footer>
+
+
+    <!-- Bootstrap JavaScript Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Custom JavaScript -->
+    <script src="js/theme.js"></script>
+
+</body>
+</html>

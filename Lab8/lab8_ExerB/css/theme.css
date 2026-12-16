@@ -1,0 +1,274 @@
+/* =========================================
+   1. THEME CUSTOMIZATION
+========================================= */
+
+:root {
+    --bs-primary: #ff5722;
+    --bs-primary-rgb: 255, 87, 34;
+    --bs-body-font-family: 'DM Sans', sans-serif;
+    --bs-body-color: #263238;
+}
+
+
+/* =========================================
+   2. GENERAL STYLING
+========================================= */
+
+body {
+    font-family: var(--bs-body-font-family);
+    color: var(--bs-body-color);
+    line-height: 1.6;
+    background-color: #ffffff;
+    overflow-x: hidden;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5 {
+    font-family: 'Orbitron', sans-serif;
+    font-weight: 700;
+}
+
+
+/* =========================================
+   3. NAVIGATION BAR
+========================================= */
+
+.navbar-brand {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 1.4rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.navbar .nav-link {
+    color: #ffffff;
+    margin-left: 12px;
+    transition: color 0.3s ease;
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link.active {
+    color: #ffb74d;
+}
+
+.btn-cart {
+    background-color: #ff5722;
+    color: #ffffff;
+    border: none;
+    font-weight: 600;
+}
+
+.btn-cart:hover {
+    background-color: #e64a19;
+    color: #ffffff;
+}
+
+
+/* =========================================
+   4. HERO SECTION
+========================================= */
+
+.hero-section {
+    min-height: 480px;
+    display: flex;
+    align-items: center;
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.65), rgba(0, 0, 0, 0.45)),
+        url('https://images.unsplash.com/photo-1498049794561-7780e7231661?w=1600');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: #ffffff;
+}
+
+.hero-content {
+    padding: 80px 0;
+}
+
+.hero-label {
+    color: #ffb74d;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.hero-content h1 {
+    font-size: clamp(2rem, 5vw, 3.5rem);
+    margin: 15px 0;
+}
+
+.hero-content p {
+    font-size: 1.2rem;
+    margin-bottom: 25px;
+}
+
+
+/* =========================================
+   5. BUTTON CUSTOMIZATION
+========================================= */
+
+.btn-primary {
+    background-color: #ff5722;
+    border-color: #ff5722;
+}
+
+.btn-primary:hover {
+    background-color: #e64a19;
+    border-color: #e64a19;
+}
+
+
+/* =========================================
+   6. SECTION HEADINGS
+========================================= */
+
+.section-heading span {
+    color: #ff5722;
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.section-heading h2 {
+    margin-top: 8px;
+    margin-bottom: 12px;
+}
+
+.section-heading p {
+    color: #6c757d;
+}
+
+
+/* =========================================
+   7. PRODUCT CARDS
+========================================= */
+
+.product-card {
+    border: none;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 22px rgba(0, 0, 0, 0.15);
+}
+
+.product-image {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.product-category {
+    color: #ff5722;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.product-card .card-title {
+    margin-top: 10px;
+    font-size: 1.1rem;
+}
+
+.product-price {
+    color: #ff5722;
+    font-size: 1.25rem;
+    font-weight: 700;
+}
+
+
+/* =========================================
+   8. CONTACT SECTION
+========================================= */
+
+.contact-section {
+    background-color: #f5f6f8;
+}
+
+.contact-form {
+    max-width: 650px;
+    padding: 30px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.07);
+}
+
+.form-control {
+    padding: 12px;
+}
+
+.form-control:focus {
+    border-color: #ff5722;
+    box-shadow: 0 0 0 0.2rem rgba(255, 87, 34, 0.15);
+}
+
+
+/* =========================================
+   9. CART MODAL
+========================================= */
+
+.modal-content {
+    border: none;
+    border-radius: 12px;
+}
+
+.modal-header {
+    background-color: #f5f6f8;
+}
+
+
+/* =========================================
+   10. FOOTER
+========================================= */
+
+.site-footer {
+    background-color: #212529;
+    color: #ffffff;
+    text-align: center;
+    padding: 35px 15px;
+}
+
+.footer-title {
+    color: #ffb74d;
+    margin-bottom: 12px;
+    font-size: 1.4rem;
+}
+
+.site-footer p {
+    color: #d1d5db;
+    margin-bottom: 8px;
+}
+
+
+/* =========================================
+   11. RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 576px) {
+
+    .hero-section {
+        min-height: 380px;
+    }
+
+    .hero-content {
+        padding: 55px 12px;
+    }
+
+    .hero-content h1 {
+        font-size: 2rem;
+    }
+
+    .product-image {
+        height: 200px;
+    }
+
+    .contact-form {
+        padding: 20px;
+    }
+}
