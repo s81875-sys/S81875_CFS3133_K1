@@ -1,0 +1,35 @@
+/* TODO: fonts and colours */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+h2 {
+    color: teal;
+}
+
+/* TODO: page header and hero text */
+header {
+    background-color: teal;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+.banner {
+    background-image: url("banner.jpg");
+    background-size: cover;
+    background-position: center;
+    padding: 150px 50px;
+    color: white;
+    text-align: left;
+}
+/* TODO: at least one hover effect */
+a:hover {
+    color: orange;
+    transition: 0.3s;
+}
+
+/* TODO: footer */
+footer{
+    margin-top: 30px;
+}
